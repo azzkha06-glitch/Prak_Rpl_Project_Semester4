@@ -1,16 +1,16 @@
 from django.shortcuts import render, redirect
+from django.contrib.auth.decorators import login_required
 from .models import Mahasiswa
-
 
 def index(request):
     return render(request, 'mahasiswa/index.html')
 
-
+@login_required(login_url='/accounts/login/')
 def daftar_mahasiswa(request):
     mahasiswas = Mahasiswa.objects.all()
     return render(request, 'mahasiswa/daftar.html', {'mahasiswas': mahasiswas})
 
-
+@login_required(login_url='/accounts/login/')
 def tambah_mahasiswa(request):
     if request.method == 'POST':
         nim = request.POST['nim']
@@ -20,7 +20,7 @@ def tambah_mahasiswa(request):
         return redirect('daftar_mahasiswa')
     return render(request, 'mahasiswa/tambah.html')
 
-
+@login_required(login_url='/accounts/login/')
 def edit_mahasiswa(request, id):
     mhs = Mahasiswa.objects.get(id=id)
     if request.method == 'POST':
@@ -31,7 +31,7 @@ def edit_mahasiswa(request, id):
         return redirect('daftar_mahasiswa')
     return render(request, 'mahasiswa/edit.html', {'mhs': mhs})
 
-
+@login_required(login_url='/accounts/login/')
 def hapus_mahasiswa(request, id):
     mhs = Mahasiswa.objects.get(id=id)
     mhs.delete()
