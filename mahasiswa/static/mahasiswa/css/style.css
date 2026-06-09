@@ -1,0 +1,384 @@
+*, *::before, *::after { 
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f4f8;
+}
+
+/* Header */
+header {
+  background: #2b6cb0;
+  color: white;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-user {
+  color: #bee3f8;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Tombol Logout */
+.btn-logout {
+  background: #c53030;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+.btn-logout:hover {
+  background: #9b2c2c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: #718096;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 40px;
+}
+
+/* Top bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.top-bar h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+/* Tombol Tambah */
+.btn-tambah {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #2b6cb0;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-tambah:hover { 
+  background: #2563a8; 
+}
+
+/* Tabel */
+.tabel-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead tr {
+  background: #2b6cb0;
+}
+
+thead th {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+tbody tr {
+  border-top: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+  background: #f7faff;
+}
+
+tbody td {
+  font-size: 14px;
+  color: #2d3748;
+  padding: 11px 16px;
+}
+
+/* Badge Program Studi */
+.badge-prodi {
+  display: inline-block;
+  background: #ebf4ff;
+  color: #1e4e8c;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-weight: 500;
+}
+
+/* Tombol Edit */
+.btn-edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #fefce8;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  border-radius: 6px;
+  font-size: 12px;
+  padding: 4px 10px;
+  text-decoration: none;
+  margin-right: 4px;
+}
+
+.btn-edit:hover { 
+  background: #fef08a; 
+}
+
+/* Tombol Hapus */
+.btn-hapus {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #fff1f2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+  border-radius: 6px;
+  font-size: 12px;
+  padding: 4px 10px;
+  text-decoration: none;
+}
+
+.btn-hapus:hover { 
+  background: #ffe4e6; 
+}
+
+/* Form */
+.form-container {
+  max-width: 500px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 28px 32px;
+}
+
+.form-container h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a202c;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 14px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  outline: none;
+  color: #2d3748;
+}
+
+.form-group input:focus {
+  border-color: #2b6cb0;
+  box-shadow: 0 0 0 3px rgba(43,108,176,0.15);
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+/* Tombol Simpan */
+.btn-simpan {
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-simpan:hover { 
+  background: #2563a8; 
+}
+
+/* Tombol Batal */
+.btn-batal {
+  background: white;
+  color: #4a5568;
+  border: 1px solid #cbd5e0;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-batal:hover { 
+  background: #f7fafc; 
+}
+
+/* Hero / Index */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 16px 0 8px;
+}
+
+.hero p {
+  font-size: 15px;
+  color: #718096;
+  margin-bottom: 24px;
+}
+
+/* Logo */
+.logo {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  border: none;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+/* Tombol Kembali */
+.btn-kembali {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  color: #2b6cb0;
+  padding: 10px 18px;
+  border: 1px solid #2b6cb0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.btn-kembali:hover {
+  background: #2b6cb0;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(43,108,176,0.25);
+}
+
+.btn-kembali:active {
+  transform: scale(0.98);
+}
+
+/* Hero Mini */
+.hero-mini {
+  background: white;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+}
+
+/* Logo Mini */
+.logo-mini {
+  width: 70px;
+  height: auto;
+  object-fit: contain;
+}
+
+.hero-mini h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #1a202c;
+}
+
+.hero-mini p {
+  margin: 6px 0 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Tombol Home */
+.btn-home {
+  background: #2b6cb0;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.btn-home:hover {
+  background: #1f5a96;
+  transform: translateY(-2px);
+}

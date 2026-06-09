@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="main-container">
+
+  <div class="hero-mini">
+    <div class="hero-left">
+      <img src="" alt="" class="">
+      <div>
+        <h2>Daftar Mahasiswa</h2>
+        <p>Sistem Data Mahasiswa Praktikum RPL</p>
+      </div>
+    </div>
+    
+    <div class="hero-actions">
+      <a href="{% url 'tambah_mahasiswa' %}" class="btn-tambah">+ Tambah Mahasiswa</a>
+      <a href="/mahasiswa/" class="btn-home"> Beranda</a>
+    </div>
+  </div>
+
+  <div class="tabel-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>NIM</th>
+          <th>Nama</th>
+          <th>Program Studi</th>
+          <th class="text-center">Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for mhs in mahasiswas %}
+        <tr>
+          <td class="font-nim">{{ mhs.nim }}</td>
+          <td class="text-capitalize">{{ mhs.nama }}</td>
+          <td>
+            <span class="badge-prodi">{{ mhs.programstudi }}</span>
+          </td>
+          <td class="text-center">
+            <div class="action-group">
+              <a href="{% url 'edit_mahasiswa' mhs.id %}" class="btn-edit">✏ Edit</a>
+              <a href="{% url 'hapus_mahasiswa' mhs.id %}" class="btn-hapus">🗑 Hapus</a>
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="form-container">
+
+  <a href="{% url 'daftar_mahasiswa' %}" class="btn-kembali">← Kembali</a>
+
+  <h2>Tambah Mahasiswa</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <div class="form-group">
+      <label>NIM</label>
+      <input type="text" name="nim" placeholder="Contoh: G.211.24.0001">
+    </div>
+
+    <div class="form-group">
+      <label>Nama</label>
+      <input type="text" name="nama" placeholder="Nama lengkap">
+    </div>
+
+    <div class="form-group">
+      <label>Program Studi</label>
+      <input type="text" name="programstudi" placeholder="Contoh: Informatika">
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-simpan">Simpan</button>
+      <a href="{% url 'daftar_mahasiswa' %}" class="btn-batal">Batal</a>
+    </div>
+
+  </form>
+</div>
+{% endblock %}
