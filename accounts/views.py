@@ -9,7 +9,7 @@ def login_view(request):
         user = authenticate(request, username=username, password=password)
         if user is not None:
             auth_login(request, user)
-            return redirect('daftar_mahasiswa')
+            return redirect('index')
         else:
             error = 'Username atau password salah!'
     return render(request, 'accounts/login.html', {'error': error})
